@@ -1,0 +1,12 @@
+build/
+*.exe
+*.o
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+salida_coloraciones/
+/coloracion.txt
+/grundy_bonnet
+/grundy_exhaustive
+/pseudo_grundy

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Si utilizas este código, cita este repositorio."
+title: "Índice de Grundy de la gráfica completa convexa"
+type: software
+authors:
+  - family-names: "Macías Márquez"
+    given-names: "Abraham Omar"
+    affiliation: "Cinvestav, Unidad Zacatenco, Departamento de Computación"
+keywords:
+  - Grundy
+  - pseudo-Grundy
+  - gráficas geométricas
+  - gráfica completa convexa
+  - adyacencia disjunta
